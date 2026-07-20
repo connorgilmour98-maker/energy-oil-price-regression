@@ -27,3 +27,14 @@ backups/
 src_backup_before_monthly/
 data/data_dictionary_backup.md
 outputs/tables/draft_interpretation.md
+
+# Local working backups and superseded files
+backups/
+src_backup_before_monthly/
+data/data_dictionary_backup.md
+
+# Generated working draft, not a final publication artifact
+outputs/tables/draft_interpretation.md
+
+# Retain the manually curated uranium series required for M3
+!data/raw/uranium_spot_manual.csv
