@@ -1,0 +1,6 @@
+model,variable,vif
+oil_ew__m4_extended,oil_ret,1.4770392838248412
+oil_ew__m4_extended,mkt_ret,2.804811391188957
+oil_ew__m4_extended,d_rate,1.1139514086473228
+oil_ew__m4_extended,d_vix,2.0952620775757285
+oil_ew__m4_extended,fx_ret,1.7208392124859717

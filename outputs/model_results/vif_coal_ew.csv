@@ -1,0 +1,5 @@
+model,variable,vif
+coal_ew__m4_extended,oil_ret,1.3460134709639437
+coal_ew__m4_extended,mkt_ret,2.356083210642064
+coal_ew__m4_extended,d_rate,1.113936156986699
+coal_ew__m4_extended,d_vix,2.0921783632941797

@@ -1,0 +1,7 @@
+model,variable,vif
+uranium_nuclear_ew__m4_extended,oil_ret,1.4870478237796023
+uranium_nuclear_ew__m4_extended,mkt_ret,2.8426846105451586
+uranium_nuclear_ew__m4_extended,commodity_ret,1.0229249984974578
+uranium_nuclear_ew__m4_extended,d_rate,1.1155377191696336
+uranium_nuclear_ew__m4_extended,d_vix,2.096117829002453
+uranium_nuclear_ew__m4_extended,fx_ret,1.7220964716109295

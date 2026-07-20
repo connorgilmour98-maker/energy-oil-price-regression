@@ -1,0 +1,5 @@
+model,lags,lb_stat,lb_p,autocorrelated_at_5pct
+oil_ew__m2_market,8,17.033208227506986,0.029765136749452154,True
+natural_gas_ew__m2_market,8,13.281885545604235,0.10251184890034827,False
+coal_ew__m2_market,8,10.988162863079985,0.20237080986312858,False
+uranium_nuclear_ew__m2_market,8,11.635378925710171,0.16822874606251234,False

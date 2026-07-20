@@ -1,0 +1,20 @@
+name: energy-oil
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas>=2.0
+  - numpy>=1.24
+  - matplotlib>=3.7
+  - statsmodels>=0.14
+  - scipy>=1.10
+  - pandas-datareader>=0.10
+  - requests>=2.31
+  - pytest>=7.4
+  - jupyter
+  - nbconvert
+  - pip
+  - python-dotenv>=1.0
+  - pip:
+      - yfinance>=0.2.40
+      - fredapi>=0.5

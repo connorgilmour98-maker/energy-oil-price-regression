@@ -1,0 +1,7 @@
+model,variable,vif
+natural_gas_ew__m4_extended,oil_ret,1.483190866249387
+natural_gas_ew__m4_extended,mkt_ret,2.8094882627137503
+natural_gas_ew__m4_extended,commodity_ret,1.0308207546742951
+natural_gas_ew__m4_extended,d_rate,1.1201391005714028
+natural_gas_ew__m4_extended,d_vix,2.095531729876383
+natural_gas_ew__m4_extended,fx_ret,1.7219835358236235

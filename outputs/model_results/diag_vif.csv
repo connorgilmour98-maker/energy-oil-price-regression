@@ -1,0 +1,9 @@
+model,variable,vif
+oil_ew__m2_market,oil_ret,1.2147404645530029
+oil_ew__m2_market,mkt_ret,1.2147404645530024
+natural_gas_ew__m2_market,oil_ret,1.2147404645530029
+natural_gas_ew__m2_market,mkt_ret,1.2147404645530024
+coal_ew__m2_market,oil_ret,1.2147404645530029
+coal_ew__m2_market,mkt_ret,1.2147404645530024
+uranium_nuclear_ew__m2_market,oil_ret,1.2147404645530029
+uranium_nuclear_ew__m2_market,mkt_ret,1.2147404645530024
